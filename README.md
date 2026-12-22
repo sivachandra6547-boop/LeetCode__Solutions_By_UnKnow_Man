@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0009-palindrome-number) |
+| [0202-happy-number](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -23,4 +24,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Hash Table
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0202-happy-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0202-happy-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
