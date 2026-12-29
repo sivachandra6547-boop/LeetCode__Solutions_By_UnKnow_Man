@@ -36,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0202-happy-number) |
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
