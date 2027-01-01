@@ -46,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/1480-running-sum-of-1d-array) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/sivachandra6547-boop/LeetCode__Solutions_By_UnKnow_Man/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
